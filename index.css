@@ -1,0 +1,222 @@
+/* GLOBAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+
+/* HEADER */
+
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:#1c1c1c;
+    box-shadow:0 3px 10px rgba(0,0,0,0.5);
+}
+
+.header img{
+    width:80px;
+    border-radius:10px;
+}
+
+.header h1{
+    color:#ff7a00;
+    font-size:30px;
+}
+
+
+/* SEARCH BAR */
+
+.Search{
+    display:flex;
+    align-items:center;
+}
+
+.search-bor{
+    padding:9px 12px;
+    border-radius:6px;
+    border:none;
+    outline:none;
+}
+
+button{
+    margin-left:10px;
+    padding:9px 16px;
+    border:none;
+    background:#ff7a00;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff5500;
+}
+
+
+/* TITLE */
+
+.text{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.text h2{
+    font-size:35px;
+    margin-bottom:25px;
+}
+
+
+/* GRID */
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+    padding:20px 60px;
+}
+
+
+/* PIZZA CARD */
+
+.item{
+    background:#1c1c1c;
+    border-radius:12px;
+    padding:15px;
+    text-align:center;
+
+    /* modern shadow */
+    box-shadow:0 6px 18px rgba(0,0,0,0.6);
+
+    /* smooth animation */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* HOVER GROW EFFECT */
+
+.item:hover{
+    transform:scale(1.05) translateY(-5px);
+
+    box-shadow:0 12px 28px rgba(0,0,0,0.8);
+}
+
+.item img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.item h3{
+    margin:15px 0;
+    color:#ff7a00;
+}
+
+
+/* STAR RATING */
+
+.star-rating{
+    display:flex;
+    justify-content:center;
+    flex-direction:row-reverse;
+}
+
+.star-rating input{
+    display:none;
+}
+
+.star-rating label{
+    font-size:20px;
+    color:#444;
+    cursor:pointer;
+    padding:3px;
+}
+
+.star-rating input:checked ~ label{
+    color:gold;
+}
+
+.star-rating label:hover,
+.star-rating label:hover ~ label{
+    color:gold;
+}
+
+
+/* FOOTER */
+
+.nav{
+    margin-top:60px;
+    background:#1c1c1c;
+    padding:40px;
+    text-align:center;
+}
+
+.nav img{
+    width:80px;
+    margin-bottom:15px;
+}
+
+.nav p{
+    max-width:600px;
+    margin:auto;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+.social-icon i{
+    font-size:22px;
+    margin:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.social-icon i:hover{
+    color:#ff7a00;
+    transform:scale(1.2);
+}
+
+
+/* SUBSCRIBE */
+
+.footer{
+    margin-top:20px;
+}
+
+.footer input{
+    padding:10px;
+    width:250px;
+    border:none;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+.footer h3{
+    margin-top:10px;
+    background:#ff7a00;
+    display:inline-block;
+    padding:8px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.footer h3:hover{
+    background:#ff5500;
+}
+
+.desc{
+    margin-top:20px;
+    font-size:14px;
+    color:#aaa;
+}
